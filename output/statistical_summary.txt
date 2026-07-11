@@ -1,0 +1,12 @@
+Statistical Decision Support Summary
+==================================================
+
+Age Hypothesis
+Average Age (Stayed): 37.41
+Average Age (Churned): 44.84
+Conclusion: Customers who churn are significantly older on average.
+
+Balance Hypothesis
+Average Balance (Stayed): 72745.30
+Average Balance (Churned): 91108.54
+Conclusion: Customers who churn have significantly higher account balances on average.
